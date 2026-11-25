@@ -1,0 +1,9 @@
+/* ===== style.css — Dashboard SIAKAD Mini ===== */
+/* Tidak ada CSS tipografi manual (font-size, font-weight, text-align, color untuk teks). */
+/* Semua tipografi menggunakan utilitas Bootstrap. */
+
+/* --- Gaya kartu --- */
+.card {
+  border-radius: 0.5rem;
+  box-shadow: 0 1px 3px rgba(0, 0, 0, 0.08);
+}
